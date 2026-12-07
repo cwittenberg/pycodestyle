@@ -1,0 +1,10 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+
+# Show diagnostics for an intentionally poorly formatted function.
+# Exit 1 means that pycodestyle found the expected style violations.
+lint_status=0
+printf '%s\n' 'def greet( name ):' '  return "Hello, "+name' |
+    python3 pycodestyle.py --show-source - || lint_status=$?
+test "$lint_status" -eq 1

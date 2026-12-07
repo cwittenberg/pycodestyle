@@ -69,6 +69,10 @@ Example usage and output
   optparse.py:357:17: E201 whitespace after '{'
   optparse.py:472:29: E221 multiple spaces before operator
 
+Run it now, within your browser:
+
+https://env.now/bash+python/gh/PyCQA/pycodestyle?entrypoint=bootup.run
+
 You can also make ``pycodestyle.py`` show the source code for each error, and
 even the relevant text from PEP 8::
 
