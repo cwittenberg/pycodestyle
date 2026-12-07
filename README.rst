@@ -71,7 +71,9 @@ Example usage and output
 
 Run it now, within your browser:
 
-https://env.now/bash+python/gh/PyCQA/pycodestyle?entrypoint=bootup.run
+.. image:: https://env.now/badges/run-now.svg
+   :target: https://env.now/bash+python/gh/PyCQA/pycodestyle?entrypoint=bootup.run
+   :alt: Run now on env.now
 
 You can also make ``pycodestyle.py`` show the source code for each error, and
 even the relevant text from PEP 8::
